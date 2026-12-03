@@ -3,8 +3,10 @@ using TMPro;
 
 public class PositionDebug : MonoBehaviour
 {
-    [SerializeField] private TextMeshPro pozycja;
-    
+    [SerializeField] private TMP_Text pozycjaL;
+    [SerializeField] private TMP_Text predkosc;
+    [SerializeField] private TMP_Text pozycjaR;
+    [SerializeField] private PlayerAccelerator playerAccelerator;
 
     private void Start()
     {
@@ -26,7 +28,9 @@ public class PositionDebug : MonoBehaviour
     {
         PositionDetector detector = PositionDetector.Instance;
 
-        pozycja.text = detector.GetHeadData().ToString() + "\n" 
-            + detector.GetHandLData().ToString() + "\n" + detector.GetHandRData().ToString();
+        pozycjaL.text = playerAccelerator.distanceL.ToString();
+        predkosc.text = "prêdkoœæ: " + playerAccelerator.speed.ToString();
+        pozycjaR.text = playerAccelerator.distanceR.ToString();
+
     }
 }

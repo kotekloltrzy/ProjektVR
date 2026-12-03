@@ -12,9 +12,9 @@ public class PositionDetector : MonoBehaviour
     public GameObject handL;
 
     [Header("Tracked Position")]
-    [SerializeField] private Vector3 headPosition;
-    [SerializeField] private Vector3 handRPosition;
-    [SerializeField] private Vector3 handLPosition;
+    [SerializeField] public Vector3 headPosition;
+    [SerializeField] public Vector3 handRPosition;
+    [SerializeField] public Vector3 handLPosition;
 
     [Header("Detection Settings")]
     [SerializeField] private float positionThreshold = 0.01f;
